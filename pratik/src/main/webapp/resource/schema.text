@@ -1,0 +1,31 @@
+
+CREATE schema `hospital_manage`;
+use hospital_manage;
+
+CREATE TABLE `doctor` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `name` varchar(45) NOT NULL,
+  `contact` varchar(45) NOT NULL,
+  `experience` varchar(45) NOT NULL,
+  `degree` varchar(45) NOT NULL,
+  `speciality` varchar(45) NOT NULL,
+  `fee` varchar(45) NOT NULL,
+  PRIMARY KEY (`id`)
+) ;
+CREATE TABLE `login` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `username` varchar(45) NOT NULL,
+  `password` varchar(45) NOT NULL,
+  `role` varchar(45) NOT NULL,
+  PRIMARY KEY (`id`)
+) ;
+CREATE TABLE `patient` (
+  `id` int NOT NULL AUTO_INCREMENT,
+  `name` varchar(45) NOT NULL,
+  `contact` varchar(45) NOT NULL,
+  `address` varchar(45) NOT NULL,
+  `gender` varchar(45) NOT NULL,
+  `age` int NOT NULL,
+  `allergy` varchar(45) NOT NULL,
+  PRIMARY KEY (`id`,`age`)
+) ;
